@@ -6,7 +6,7 @@ title: Further traits for genus two and higher
 # Further traits for genus two and higher
 
 Six traits add new isogeny, torsion, divisor and canonical-ring data. The
-registry contains 56 traits; these six expose 101 top-level output fields.
+registry contains 58 traits; these six expose 101 top-level output fields.
 Nested records retain exact coefficients, kernels, matrices, equations and
 verification results. All six work through `dissect-compute-json`,
 `dissect-compute-db` and `dissect-higher-genus-report`.
