@@ -55,6 +55,8 @@ from .jacobian_torsion import JacobianTorsionTrait
 from .symmetric_power_divisors import SymmetricPowerDivisorsTrait
 from .frobenius_orders import FrobeniusOrdersTrait
 from .canonical_relations import CanonicalRelationsTrait
+from .elliptic_gluing import EllipticGluingTrait
+from .elliptic_prym_covers import EllipticPrymCoversTrait
 
 TRAITS = dict(
     map(
@@ -116,6 +118,8 @@ TRAITS = dict(
             SymmetricPowerDivisorsTrait,
             FrobeniusOrdersTrait,
             CanonicalRelationsTrait,
+            EllipticGluingTrait,
+            EllipticPrymCoversTrait,
         ],
     )
 )

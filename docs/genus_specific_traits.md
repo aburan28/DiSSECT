@@ -20,7 +20,7 @@ field and completeness separately.
 | 4 | `genus4_canonical_quadric` | Canonical quadric/cubic, cone versus split/nonsplit quadric, explicit trigonal pencils, descent and automorphism action |
 | 4 | `genus4_tritangents` | Odd-theta tritangent planes, contact divisors, Frobenius action, even-theta pencil planes and incidences |
 
-The registry has 56 traits. These six expose 103 top-level fields, with contact
+The registry has 58 traits. These six expose 103 top-level fields, with contact
 forms, matrices, permutations and maps nested in the records. Their schemas
 and parameter bounds are available as `TRAITS[name].OUTPUT` and
 `TRAITS[name].DEFAULT_PARAMS`. See the [common reference](detailed_cover_traits.md)

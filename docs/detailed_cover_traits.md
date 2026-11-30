@@ -36,7 +36,7 @@ The combined report constructs each model once and shares successful
 function-field and L-polynomial computations between traits. The individual
 report includes the input model, field, effective parameters and Sage/Python
 versions for reproducibility. The individual
-trait registry now contains 56 traits. The twenty-one detailed traits expose 338
+trait registry now contains 58 traits. The twenty-one detailed traits expose 338
 top-level output fields, including status and scope fields; matrix entries,
 local fibers, invariant coordinates and place records are structured data.
 Use `TRAITS[name].OUTPUT` to inspect the full schema and descriptions.

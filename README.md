@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://gitlab.fi.muni.cz/x408178/curve_analyzer/-/blob/master/LICENSE)
 [![language](https://badgen.net/badge/language/python,sage/purple?list=/)](https://www.sagemath.org/)
-[![traits](https://badgen.net/badge/traits/56/blue)](https://github.com/aburan28/DiSSECT/tree/master/dissect/traits)
+[![traits](https://badgen.net/badge/traits/58/blue)](https://github.com/aburan28/DiSSECT/tree/master/dissect/traits)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/crocs-muni/DiSSECT/blob/master/dissect/analysis/playground.ipynb#offline=1)
 
 DiSSECT is, to the best of our knowledge, the largest publicly available database of standardized elliptic curves (taken from our [sister project](https://neuromancer.sk/std/)) and offers generation of simulated curves according to the mentioned standards. The tool contains over 20 tests (which we call traits), each computing curve properties, ranging from classical algebraic ones to unconventional ones and those connected to implementations. After obtaining their empirical distributions, the traits allow us to compare the simulated curves to the standard ones. Finally, DiSSECT provides an easy-to-use interface for implementations of custom traits and their interactive visualization via Jupyter notebook.
@@ -85,6 +85,19 @@ dissect-compute-db -t TRAIT_NAME --database DATABASE_URL
 By default, the command uses all available curves. You can filter them using optional arguments, see the help menu (`-h`).
 
 ### Higher-genus curves
+
+The `elliptic_gluing` trait computes rational 2-torsion cyclic self-gluing
+conditions and 3-torsion anti-isometries for elliptic curves. The
+`elliptic_prym_covers` trait builds explicit genus-three double covers and
+their genus-two Prym quotients. It reports a full 3-torsion field-degree score
+only when the available arithmetic certifies every term. See the
+[elliptic gluing and Prym guide](docs/elliptic_gluing_prym.md) for the NIST
+examples, score bounds, and resource limits.
+
+```shell
+dissect-compute-json -t elliptic_gluing -i examples/nist_gluing_curves.json
+dissect-compute-json -t elliptic_prym_covers -i examples/nist_gluing_curves.json --params '{"compute_score":0}'
+```
 
 This fork also accepts hyperelliptic equations, smooth projective plane curves,
 cyclic trigonal covers, and canonical quadric-cubic intersections in genus four.
